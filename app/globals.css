@@ -298,7 +298,7 @@ a:hover .arrow-icon, button:hover .arrow-icon { transform: translate(2px, -2px);
 .blog-entry-copy { display: flex; flex-direction: column; align-items: flex-start; }
 .blog-entry-meta { color: #5b6259; font-size: 11px; }
 .blog-entry-meta i { font-style: normal; margin-inline: 8px; color: #939991; }
-.blog-entry-copy strong { max-width: 640px; margin-top: 12px; font-family: var(--font-display); font-size: clamp(26px, 3vw, 40px); font-weight: 700; letter-spacing: -.055em; line-height: 1.16; }
+.blog-entry-title { max-width: 640px; margin-top: 12px; font-family: var(--font-display); font-size: clamp(26px, 3vw, 40px); font-weight: 700; letter-spacing: -.055em; line-height: 1.16; }
 .blog-entry-copy > .blog-entry-desc { max-width: 590px; margin-top: 12px; color: #485047; font-size: 13px; line-height: 1.8; }
 .blog-entry-arrow { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-top: 4px; border: 1px solid var(--line); border-radius: 50%; color: var(--accent); }
 .blog-next { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; padding: 45px; background: var(--mint); border-radius: 9px; }
@@ -661,7 +661,7 @@ a:hover .arrow-icon, button:hover .arrow-icon { transform: translate(2px, -2px);
   .blog-entry { position: relative; display: flex; flex-direction: column; gap: 12px; padding: 24px 4px; }
   .blog-entry:hover { padding-inline: 10px; }
   .blog-entry-number { padding-top: 0; }
-  .blog-entry-copy strong { font-size: 29px; padding-right: 22px; }
+  .blog-entry-title { font-size: 29px; padding-right: 22px; }
   .blog-entry-copy > .blog-entry-desc { font-size: 12px; }
   .blog-entry-arrow { position: absolute; right: 3px; top: 57px; width: 30px; height: 30px; }
   .blog-entry-arrow .arrow-icon { width: 16px; height: 16px; }

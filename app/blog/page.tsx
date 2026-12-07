@@ -35,7 +35,7 @@ export default function BlogPage() {
             <a className="text-link" href="/blog/rss.xml">RSS feed<Arrow diagonal /></a>
           </div>
           <TagNav tags={tags} />
-          <BlogList posts={posts} />
+          <BlogList posts={posts} heading="h3" />
         </section>
       </Reveal>
 
