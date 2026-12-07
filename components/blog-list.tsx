@@ -2,22 +2,22 @@ import Link from "next/link";
 import { Arrow } from "@/components/icons";
 import { formatBlogDate, type PostMeta } from "@/lib/blog";
 
-export function BlogList({ posts }: { posts: PostMeta[] }) {
+export function BlogList({ posts, heading: Heading = "h2" }: { posts: PostMeta[]; heading?: "h2" | "h3" }) {
   return (
     <ol className="blog-entries">
       {posts.map((post, index) => (
         <li key={post.slug}>
           <Link className="blog-entry" href={`/blog/${post.slug}`}>
             <span className="blog-entry-number">{String(posts.length - index).padStart(2, "0")} / {post.category}</span>
-            <span className="blog-entry-copy">
+            <div className="blog-entry-copy">
               <span className="blog-entry-meta">
                 <time dateTime={post.date}>{formatBlogDate(post.date)}</time> <i aria-hidden="true">/</i> {post.readMinutes} min read
                 {post.draft && <b className="blog-draft-badge">Draft</b>}
               </span>
-              <strong>{post.title}</strong>
+              <Heading className="blog-entry-title">{post.title}</Heading>
               <span className="blog-entry-desc">{post.description}</span>
               {post.tags.length > 0 && <span className="blog-entry-tags">{post.tags.map((tag) => <em key={tag}>{tag}</em>)}</span>}
-            </span>
+            </div>
             <span className="blog-entry-arrow" aria-hidden="true"><Arrow diagonal /></span>
           </Link>
         </li>
